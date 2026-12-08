@@ -236,7 +236,7 @@ html
 <div class="iphone-pro-max" ><div class="text-wrapper" >LIST OF EVENTS :</div>
 <div class="CSS-battle-field" >---&gt;&nbsp;&nbsp; CSS Battle Field</div>
 <div class="UI-UX-glitch-era" >---&gt;&nbsp;&nbsp; UI/UX Glitch Era</div>
-<div class="python-raper" >---&gt;&nbsp;&nbsp;Python Raper</div>
+<div class="python-rapper" >---&gt;&nbsp;&nbsp;Python Raper</div>
 <div class="rectangle" ></div>
 <div class="div" ></div>
 <div class="rectangle-2" ></div>
@@ -582,8 +582,8 @@ a {
 <img width="452" height="758" alt="image" src="https://github.com/user-attachments/assets/08ead032-c16b-4aa8-a9ff-4fc4bd3e833f" />
 
 ## Page 2:
+<img width="460" height="758" alt="image" src="https://github.com/user-attachments/assets/0f820c9e-2ab4-43fe-8366-03ed2cbe6c9a" />
 
-<img width="405" height="680" alt="image" src="https://github.com/user-attachments/assets/f59e6c82-0ea3-45d3-bae8-35ec528105ff" />
 
 
 ## Page 3:
